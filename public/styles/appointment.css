@@ -1,0 +1,281 @@
+.appointment-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            margin-top: 30px;
+            align-items: start;
+        }
+        
+        .doctor-info-sidebar {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+        
+        .doctor-image {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            text-align: center;
+        }
+        
+        .doctor-image img {
+            max-width: 100%;
+            height: auto;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        .doctor-details h2 {
+            color: #2c7fb8;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        
+        .doctor-specialty {
+            font-size: 18px;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 10px;
+            padding: 8px 12px;
+            background: #f0f8ff;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        
+        .doctor-clinic {
+            color: #666;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 5px;
+        }
+        
+        .doctor-clinic i {
+            color: #2c7fb8;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+        
+        .doctor-experience {
+            color: #666;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background: #fff3e0;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        
+        .doctor-description {
+            color: #666;
+            line-height: 1.5;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .calendar-main-section {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .calendar-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            flex: 1;
+        }
+        
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .calendar-header h2 {
+            color: #2c7fb8;
+            margin: 0;
+            font-size: 24px;
+        }
+        
+        .calendar-nav {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .calendar-nav button {
+            background-color: #2c7fb8;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .calendar-nav button:hover:not(:disabled) {
+            background-color: #1d5a8a;
+        }
+        
+        .calendar-nav button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+        
+        .calendar {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .calendar th {
+            background-color: #f8f9fa;
+            padding: 12px;
+            text-align: center;
+            font-weight: 600;
+            color: #2c7fb8;
+            border: 1px solid #dee2e6;
+        }
+        
+        .calendar td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #dee2e6;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .calendar td:hover:not(.other-month):not(.past):not(.booked) {
+            background-color: #e3f2fd;
+        }
+        
+        .calendar td.selected {
+            background-color: #2c7fb8;
+            color: white;
+        }
+        
+        .calendar td.other-month {
+            color: #adb5bd;
+            background-color: #f8f9fa;
+            cursor: not-allowed;
+        }
+        
+        .calendar td.past {
+            color: #adb5bd;
+            background-color: #f8f9fa;
+            cursor: not-allowed;
+        }
+        
+        .calendar td.booked {
+            color: #dc3545;
+            background-color: #ffe6e6;
+            cursor: not-allowed;
+            text-decoration: line-through;
+        }
+        
+        .calendar td.today {
+            background-color: #fff3cd;
+            font-weight: bold;
+        }
+
+        .select-time-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            flex: 1;
+        }
+        
+        .appointment-times {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .time-slot {
+            background-color: #e3f2fd;
+            border: 1px solid #90caf9;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.3s, border-color 0.3s;
+            font-weight: 500;
+        }
+        
+        .time-slot:hover:not(.booked) {
+            background-color: #bbdefb;
+            border-color: #64b5f6;
+        }
+        
+        .time-slot.selected {
+            background-color: #2c7fb8;
+            color: white;
+            border-color: #2c7fb8;
+        }
+        
+        .time-slot.booked {
+            background-color: #ffcdd2;
+            border-color: #ef9a9a;
+            color: #b71c1c;
+            cursor: not-allowed;
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+        
+        .appointment-form-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .appointment-form-section h2 {
+            color: #2c7fb8;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        #appointmentDetails {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        #appointmentDetails span {
+            font-weight: 600;
+            color: #2c7fb8;
+        }
+        
+        .no-times-message {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            padding: 20px;
+        }
+        
+        .info-section {
+            margin-bottom: 25px;
+        }
+        
+        .info-section:last-child {
+            margin-bottom: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .appointment-container {
+                grid-template-columns: 1fr;
+            }
+        }
